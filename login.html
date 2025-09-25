@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Internship Management System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-gradient-to-r from-blue-600 to-indigo-700 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-md w-full space-y-6">
+    <!-- Title -->
+    <div class="text-center">
+      <h2 class="text-3xl font-extrabold text-blue-800">Welcome to Internship System</h2>
+      <p class="text-gray-500">Login to your Internship Account</p>
+    </div>
+
+    <!-- Login Form -->
+    <form action="dashboard.php" method="POST" class="space-y-5">
+      <!-- Email -->
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+        <div class="flex items-center border rounded-lg px-3 py-2 bg-gray-100 focus-within:ring-2 focus-within:ring-blue-400">
+          <i class="fas fa-envelope text-gray-400 mr-2"></i>
+          <input type="email" name="email" required class="w-full bg-transparent focus:outline-none" placeholder="example@domain.com" />
+        </div>
+      </div>
+
+      <!-- Password -->
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Password</label>
+        <div class="flex items-center border rounded-lg px-3 py-2 bg-gray-100 focus-within:ring-2 focus-within:ring-blue-400">
+          <i class="fas fa-lock text-gray-400 mr-2"></i>
+          <input type="password" name="password" required class="w-full bg-transparent focus:outline-none" placeholder="••••••••" />
+        </div>
+      </div>
+
+      <!-- Remember & Forgot -->
+      <div class="flex justify-between items-center text-sm">
+        <label class="flex items-center space-x-2">
+          <input type="checkbox" class="accent-blue-600" />
+          <span>Remember me</span>
+        </label>
+        <a href="#" class="text-blue-600 hover:underline">Forgot password?</a>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="w-full py-2 px-4 bg-blue-600 text-white font-semibold rounded-lg shadow-md hover:bg-blue-700 transition">
+        Login
+      </button>
+    </form>
+
+    <!-- Register Link -->
+    <p class="text-center text-sm text-gray-600">
+      Don’t have an account?
+      <a href="register.php" class="text-blue-600 hover:underline font-medium">Sign up</a>
+    </p>
+  </div>
+
+</body>
+</html>
